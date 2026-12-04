@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -13,7 +14,206 @@
 
   <body>
     <div class="frame">
-      <div class="main_frame">hello world</div>
+      <div class="main_frame">
+        <div class="left_frame">
+          <div class="left_1">
+            <div class="left_1_1">
+              <img
+                src="images/Profile.png"
+                width="156px"
+                height="142px"
+                alt=""
+              />
+            </div>
+            <div class="left_1_2"><%=user.name%></div>
+            <div class="left_1_3"><%=user.profession%></div>
+            <div class="left_icons">
+              <a href="">
+                <div class="icon">
+                  <img src="icon/facebook.svg" class="icon-1" alt="" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="icon/instagram.svg" class="icon-1" alt="" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="icon/twitter.svg" class="icon-1" alt="" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="icon/linkedin.svg" class="icon-1" alt="" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="icon/youtube.svg" class="icon-1" alt="" />
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <img src="icon/dribbble.svg" class="icon-1" alt="" />
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_2">
+            <div class="left_2_1">
+              <div class="yosh">Age:</div>
+              <div class="20"><%=user.age%></div>
+            </div>
+            <div class="left_2_2">
+              <div class="residence">Residemce:</div>
+              <div><%=user.residence%></div>
+            </div>
+            <div class="left_2_3">
+              <div class="freelance">Freelance:</div>
+              <div class="available">Available</div>
+            </div>
+            <div class="left_2_4">
+              <div class="address">Address:</div>
+              <div><%=user.adress%></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_3">
+            <div><h2>Languages</h2></div>
+            <div class="uzbek">
+              <div><%=user.languages[0];%></div>
+              <div><span>100%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 100%"></div></div>
+            <div class="korean">
+              <div><%=user.languages[1];%></div>
+              <div><span>80%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 80%"></div></div>
+            <div></div>
+            <div class="english">
+              <div><%=user.languages[2];%></div>
+              <div><span>60%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 60%"></div></div>
+            <div></div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_4">
+            <div><h2>Skills</h2></div>
+            <div class="skill_1">
+              <div><%=user.skills[0];%></div>
+              <div><span>90%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 90%"></div></div>
+            <div class="skill_1">
+              <div><%=user.skills[1];%></div>
+              <div><span>85%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 85%"></div></div>
+            <div class="skill_1">
+              <div><%=user.skills[2];%></div>
+              <div><span>80%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 80%"></div></div>
+            <div class="skill_1">
+              <div><%=user.skills[3];%></div>
+              <div><span>75%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 75%"></div></div>
+            <div class="skill_1">
+              <div><%=user.skills[4];%></div>
+              <div><span>85%</span></div>
+            </div>
+            <div class="bar"><div class="fill" style="width: 85%"></div></div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_5">
+            <div><h2>Extra Skills</h2></div>
+            <div class="boots">
+              <div><img src="/author/icon/kon.svg" alt="icon" /></div>
+              <div style="margin-left: 15px"><%=user.extra_skills[0]%></div>
+            </div>
+            <div class="boots">
+              <div><img src="/author/icon/kon.svg" alt="icon" /></div>
+              <div style="margin-left: 15px"><%=user.extra_skills[1]%></div>
+            </div>
+            <div class="boots">
+              <div><img src="/author/icon/kon.svg" alt="icon" /></div>
+              <div style="margin-left: 15px"><%=user.extra_skills[2]%></div>
+            </div>
+            <div class="boots">
+              <div><img src="/author/icon/kon.svg" alt="icon" /></div>
+              <div style="margin-left: 15px"><%=user.extra_skills[3]%></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+        </div>
+        <div class="midd_frame">
+          <div class="top">
+            <div class="top_1">
+              <div class="doctor">
+                <h3>Doctor neurologists in OHSU Hospital</h3>
+              </div>
+              <div class="about_me"><%=user.about_me%></div>
+              <div class="butt"><button>HERE ME →</button></div>
+            </div>
+            <div class="top_2">
+              <img src="/author/images/Your Image 1.png" alt="" />
+            </div>
+          </div>
+          <div class="under">
+            <h2>My Service</h2>
+            <p class="matn"><%=user.service_desc%></p>
+            <div class="xizmatlar">
+              <div class="card">
+                <img src="/author/icon/coding.svg" alt="" />
+                <h3>Web Development</h3>
+                <p>Blog, E-Commerce</p>
+              </div>
+              <div class="card">
+                <img src="/author/icon/uiux.svg" alt="" />
+                <h3>UI/UX Design</h3>
+                <p>Mobile App, Web Design</p>
+              </div>
+              <div class="card">
+                <img src="/author/icon/sound.svg" alt="" />
+                <h3>Sound Design</h3>
+                <p>Voice Over, Beat Making</p>
+              </div>
+              <div class="card">
+                <img src="/author/icon/game.svg" alt="" />
+                <h3>Game Design</h3>
+                <p>Character Design, Props & Objects</p>
+              </div>
+              <div class="card">
+                <img src="/author/icon/photo.svg" alt="" />
+                <h3>Photography</h3>
+                <p>Portrait, Products Photography</p>
+              </div>
+              <div class="card ad">
+                <h3>Advertising</h3>
+                <p>
+                  Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Vitae
+                  Nulla Diam In Ac Dictum A Urna Viverra Morbi.
+                </p>
+                <a href="#" class="order">ORDER NOW ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="right_frame">
+          <img src="icon/contrast.svg" alt="" />
+          <img src="icon/home.svg" alt="" style="margin-top: 120px" />
+          <img src="icon/services.svg" alt="" />
+          <img src="icon/cv.svg" alt="" />
+          <img src="icon/portfolio.svg" alt="" />
+          <img src="icon/blog.svg" alt="" />
+          <img src="icon/contact.svg" alt="" />
+        </div>
+      </div>
     </div>
   </body>
 </html>
