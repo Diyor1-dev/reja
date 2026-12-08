@@ -4,7 +4,8 @@ const http = require("http");
 const mongodb = require("mongodb");
 
 let db;
-const connectionString = process.env.MONGODB_URI;
+const connectionString =
+  "mongodb+srv://mukhammadyornizomidinov432_db_user:UqsOXtdpXOW0ILdws@mukhammadyor.7yxrcg7.mongodb.net/Reja?retryWrites=true&w=majority";
 mongodb.MongoClient.connect(
   connectionString,
   {
