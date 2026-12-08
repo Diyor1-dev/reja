@@ -1,11 +1,10 @@
-require("dotenv").config();
 const http = require("http");
 
 const mongodb = require("mongodb");
 
 let db;
 const connectionString =
-  "mongodb+srv://mukhammadyornizomidinov432_db_user:UqsOXtdpXOW0ILdws@mukhammadyor.7yxrcg7.mongodb.net/Reja?retryWrites=true&w=majority";
+  "mongodb+srv://mukhammadyornizomidinov432_db_user:UqsOXtdpXOW0ILdw@mukhammadyor.7yxrcg7.mongodb.net/Reja?retryWrites=true&w=majority";
 mongodb.MongoClient.connect(
   connectionString,
   {
