@@ -96,16 +96,69 @@
 
 // MIT task B
 
-function countDigits(str) {
-  let count = 0;
+// function countDigits(str) {
+//   let count = 0;
 
-  for (let i = 0; i < str.length; i++) {
-    if (str[i] >= "0" && str[i] <= "9") {
-      count++;
-    }
+//   for (let i = 0; i < str.length; i++) {
+//     if (str[i] >= "0" && str[i] <= "9") {
+//       count++;
+//     }
+//   }
+
+//   return count;
+// }
+
+// console.log(countDigits("ad2a54y79we434t0sfgb9"));
+
+// MIT C Taask
+
+class Shop {
+  constructor(non, lagmon, cola) {
+    this.non = non;
+    this.lagmon = lagmon;
+    this.cola = cola;
   }
 
-  return count;
+  vaqt() {
+    const now = new Date();
+    const soat = String(now.getHours()).padStart(2, "0");
+    const daqiqa = String(now.getMinutes()).padStart(2, "0");
+    return `${soat}:${daqiqa}`;
+  }
+
+  qoldiq() {
+    const xabar = `Hozir ${this.vaqt()}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`;
+    console.log(xabar);
+    return xabar;
+  }
+
+  sotish(mahsulot, soni) {
+    if (this[mahsulot] === undefined) {
+      console.log(`${this.vaqt()}: "${mahsulot}" degan mahsulot yo'q`);
+      return;
+    }
+    if (this[mahsulot] < soni) {
+      console.log(
+        `${this.vaqt()}: Yetarli ${mahsulot} yo'q (bor: ${this[mahsulot]}ta)`,
+      );
+      return;
+    }
+    this[mahsulot] -= soni;
+    console.log(`${this.vaqt()}da ${soni}ta ${mahsulot} sotildi`);
+  }
+
+  qabul(mahsulot, soni) {
+    if (this[mahsulot] === undefined) {
+      console.log(`${this.vaqt()}: "${mahsulot}" degan mahsulot yo'q`);
+      return;
+    }
+    this[mahsulot] += soni;
+    console.log(`${this.vaqt()}da ${soni}ta ${mahsulot} qabul qilindi`);
+  }
 }
 
-console.log(countDigits("ad2a54y79we434t0sfgb9"));
+const shop = new Shop(4, 5, 2);
+shop.qoldiq();
+shop.sotish("non", 3);
+shop.qabul("cola", 4);
+shop.qoldiq();
