@@ -112,53 +112,78 @@
 
 // MIT C Taask
 
-class Shop {
-  constructor(non, lagmon, cola) {
-    this.non = non;
-    this.lagmon = lagmon;
-    this.cola = cola;
-  }
+// class Shop {
+//   constructor(non, lagmon, cola) {
+//     this.non = non;
+//     this.lagmon = lagmon;
+//     this.cola = cola;
+//   }
 
-  vaqt() {
-    const now = new Date();
-    const soat = String(now.getHours()).padStart(2, "0");
-    const daqiqa = String(now.getMinutes()).padStart(2, "0");
-    return `${soat}:${daqiqa}`;
-  }
+//   vaqt() {
+//     const now = new Date();
+//     const soat = String(now.getHours()).padStart(2, "0");
+//     const daqiqa = String(now.getMinutes()).padStart(2, "0");
+//     return `${soat}:${daqiqa}`;
+//   }
 
-  qoldiq() {
-    const xabar = `Hozir ${this.vaqt()}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`;
-    console.log(xabar);
-    return xabar;
-  }
+//   qoldiq() {
+//     const xabar = `Hozir ${this.vaqt()}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`;
+//     console.log(xabar);
+//     return xabar;
+//   }
 
-  sotish(mahsulot, soni) {
-    if (this[mahsulot] === undefined) {
-      console.log(`${this.vaqt()}: "${mahsulot}" degan mahsulot yo'q`);
-      return;
+//   sotish(mahsulot, soni) {
+//     if (this[mahsulot] === undefined) {
+//       console.log(`${this.vaqt()}: "${mahsulot}" degan mahsulot yo'q`);
+//       return;
+//     }
+//     if (this[mahsulot] < soni) {
+//       console.log(
+//         `${this.vaqt()}: Yetarli ${mahsulot} yo'q (bor: ${this[mahsulot]}ta)`,
+//       );
+//       return;
+//     }
+//     this[mahsulot] -= soni;
+//     console.log(`${this.vaqt()}da ${soni}ta ${mahsulot} sotildi`);
+//   }
+
+//   qabul(mahsulot, soni) {
+//     if (this[mahsulot] === undefined) {
+//       console.log(`${this.vaqt()}: "${mahsulot}" degan mahsulot yo'q`);
+//       return;
+//     }
+//     this[mahsulot] += soni;
+//     console.log(`${this.vaqt()}da ${soni}ta ${mahsulot} qabul qilindi`);
+//   }
+// }
+
+// const shop = new Shop(4, 5, 2);
+// shop.qoldiq();
+// shop.sotish("non", 3);
+// shop.qabul("cola", 4);
+// shop.qoldiq();
+
+//MIT task D
+
+// function checkContent(a, b) {
+//   return a.split("").sort().join("") === b.split("").sort().join("");
+// }
+
+// console.log(checkContent("mitgroup", "gmtiprou"));
+// console.log(checkContent("salom", "molas"));
+
+// MIT task F
+
+function findDoublers(text) {
+  for (let i = 0; i < text.length; i++) {
+    for (let j = i + 1; j < text.length; j++) {
+      if (text[i] === text[j]) {
+        return true;
+      }
     }
-    if (this[mahsulot] < soni) {
-      console.log(
-        `${this.vaqt()}: Yetarli ${mahsulot} yo'q (bor: ${this[mahsulot]}ta)`,
-      );
-      return;
-    }
-    this[mahsulot] -= soni;
-    console.log(`${this.vaqt()}da ${soni}ta ${mahsulot} sotildi`);
   }
-
-  qabul(mahsulot, soni) {
-    if (this[mahsulot] === undefined) {
-      console.log(`${this.vaqt()}: "${mahsulot}" degan mahsulot yo'q`);
-      return;
-    }
-    this[mahsulot] += soni;
-    console.log(`${this.vaqt()}da ${soni}ta ${mahsulot} qabul qilindi`);
-  }
+  return false;
 }
 
-const shop = new Shop(4, 5, 2);
-shop.qoldiq();
-shop.sotish("non", 3);
-shop.qabul("cola", 4);
-shop.qoldiq();
+console.log(findDoublers("hello"));
+console.log(findDoublers("world"));
