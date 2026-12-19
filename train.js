@@ -174,16 +174,34 @@
 
 // MIT task F
 
-function findDoublers(text) {
-  for (let i = 0; i < text.length; i++) {
-    for (let j = i + 1; j < text.length; j++) {
-      if (text[i] === text[j]) {
-        return true;
-      }
+// function findDoublers(text) {
+//   for (let i = 0; i < text.length; i++) {
+//     for (let j = i + 1; j < text.length; j++) {
+//       if (text[i] === text[j]) {
+//         return true;
+//       }
+//     }
+//   }
+//   return false;
+// }
+
+// console.log(findDoublers("hello"));
+// console.log(findDoublers("world"));
+
+// MIT task G
+function unliSoni(matn) {
+  const unlilar = "aeiou";
+  let soni = 0;
+
+  for (const harf of matn.toLowerCase()) {
+    if (unlilar.includes(harf)) {
+      soni++;
     }
   }
-  return false;
+  return soni;
 }
 
-console.log(findDoublers("hello"));
-console.log(findDoublers("world"));
+console.log(unliSoni("string"));
+console.log(unliSoni("andijon"));
+console.log(unliSoni("busan"));
+console.log(unliSoni("Mashshaaqqat"));
